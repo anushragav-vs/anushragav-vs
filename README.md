@@ -1,10 +1,8 @@
-## Delivery pipeline
-
 <p align="center">
   <img src="https://www.gitskins.com/api/section/hero?username=anushragav-vs&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F291771286%3Fu%3De7d22fc86b806b4d1769171c255ec106b71395cc%26v%3D4" alt="anushragav-vs hero visual" />
 </p>
 
-**Anush Ragav V S** · AI/ML Student & Quantitative Finance Explorer | Low-Latency GPU Systems, Algorithmic Trading & Applied ML
+**Anush Ragav V S** · AI/ML Student & Quantitative Finance Explorer | Algorithmic Trading & Applied ML
 
 <p align="center">
   <a href="https://main.d1ubsrtqdn4aew.amplifyapp.com/"><img src="https://img.shields.io/badge/PORTFOLIO-111827?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" /></a>
@@ -12,9 +10,8 @@
   <a href="https://github.com/anushragav-vs"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-## Operating principles
 
-<pre><code>ROLE        = Low-Latency GPU Systems & Quantitative Finance Explorer
+<pre><code>ROLE        = Quantitative Finance Explorer
 LOCATION    = India
 PUBLIC_REPOS = 10
 COMMUNITY   = 0 followers</code></pre>
@@ -95,4 +92,4 @@ First-year B.E. CSE (AI/ML) student at K. S. Rangasamy College of Technology. Co
 
 <a href="https://github.com/anushragav-vs">GitHub</a> · <a href="https://main.d1ubsrtqdn4aew.amplifyapp.com/">Portfolio Website</a> · <a href="https://www.linkedin.com/in/anush-ragav-v-s-a90777415/">LinkedIn</a>
 
-<p align="center"><sub>Anush Ragav V S · <a href="https://www.gitskins.com/readme-generator?template=community-devops-remix-7hq3">DevOps Remix</a> template by <a href="https://www.gitskins.com/creators/thisisohan">@thisisohan</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=devops">DevOps</a> by GitSkins · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<p align="center"><sub>Anush Ragav V S</a></sub></p>
